@@ -4,7 +4,7 @@ import streamlit as st
 
 st.set_page_config(page_title="Sales demo", layout="wide")
 
-st.title("Monthly sales by region")
+st.title("Monthly sales by region, updated from Git")
 st.caption("Invented data, for demonstration only.")
 
 rng = np.random.default_rng(7)
